@@ -1,0 +1,35 @@
+[
+  {
+    "id": "profile-main",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "name": "Darshan Satbhai",
+    "role": "Flutter & React Developer",
+    "tagline": "building mobile & web products with modern AI workflows.",
+    "bio": "I’m Darshan Satbhai — a B.Sc. IT student at Shreyarth University and a Flutter & React developer based in Ahmedabad, Gujarat. I build cross-platform mobile apps, interactive web experiences, VS Code extensions, and desktop utilities like WinDeck by pairing solid engineering with AI-augmented workflows.",
+    "location": "Ahmedabad, Gujarat, India",
+    "email": "darshansatbhai38@gmail.com",
+    "resumeUrl": "/Darshan_Fresher_Resume.pdf",
+    "avatar": {
+      "url": "",
+      "alt": "Darshan Satbhai — Flutter & React Developer"
+    },
+    "heroTitle": "With clean code comes bold possibility.",
+    "stats": [
+      {
+        "label": "Projects shipped",
+        "value": 8
+      },
+      {
+        "label": "Public repos",
+        "value": 33
+      },
+      {
+        "label": "Years creating",
+        "value": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "exp-01",
+    "createdAt": "2026-05-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "role": "Mobile App Development Intern (Flutter)",
+    "company": "Praxinfo",
+    "period": "May 2026 – June 2026",
+    "location": "Ahmedabad, Gujarat",
+    "description": "Completed summer internship training focused on cross-platform mobile application development with Flutter.",
+    "achievements": [
+      "Built responsive mobile screen layouts, widgets, and app navigation structures under mentor guidance.",
+      "Practiced clean Flutter/Dart architecture for real-world utility and media interfaces."
+    ],
+    "tech": ["Flutter", "Dart", "Mobile UI"]
+  },
+  {
+    "id": "exp-02",
+    "createdAt": "2025-06-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 1,
+    "isPublished": true,
+    "role": "Web Development Intern",
+    "company": "Praxinfo",
+    "period": "June 2025 (1 Month)",
+    "location": "Ahmedabad, Gujarat",
+    "description": "Completed a 1-month summer training program centered on structured web fundamentals and responsive interfaces.",
+    "achievements": [
+      "Created clean, semantic HTML5 and CSS3 page layouts with responsive behavior.",
+      "Collaborated through code reviews and iterative UI feedback sessions."
+    ],
+    "tech": ["HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "id": "exp-03",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 2,
+    "isPublished": true,
+    "role": "AI-Augmented & Full-Stack Builder",
+    "company": "Independent",
+    "period": "2024 – Present",
+    "location": "Ahmedabad, Gujarat",
+    "description": "Designing and shipping web apps, desktop suites, VS Code extensions, and 3D browser experiments using modern AI workflows.",
+    "achievements": [
+      "Shipped WinDeck, SpiddyWeb, CodeDoctor, LazyReadme, Urban Runner, and Solar System Explorer.",
+      "Combined React, Vite, Framer Motion, Node.js, Firebase, Flutter, and Three.js with LLM orchestration."
+    ],
+    "tech": ["React", "Vite", "Framer Motion", "Node.js", "Firebase", "Gemini AI"]
+  },
+  {
+    "id": "exp-04",
+    "createdAt": "2024-06-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 3,
+    "isPublished": true,
+    "role": "Bachelor of Science in Information Technology",
+    "company": "Shreyarth University",
+    "period": "2024 – Present",
+    "location": "Ahmedabad, Gujarat",
+    "description": "Undergraduate degree focused on web design, programming fundamentals, software architecture, and databases.",
+    "achievements": [
+      "HSC (Science Stream) — Shree S.D. Vyas Sharda Shikshan Sankul, Ahmedabad (2024, 69.33%).",
+      "SSC — Shree S.D. Vyas Sharda Shikshan Sankul, Ahmedabad (2022, 74.16%)."
+    ],
+    "tech": ["C", "SQL", "Web Design", "Databases"]
+  }
+]

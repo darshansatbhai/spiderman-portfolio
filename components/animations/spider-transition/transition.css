@@ -1,0 +1,47 @@
+.spider-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  overflow: hidden;
+  touch-action: none;
+  pointer-events: auto;
+  contain: strict;
+}
+.spider-transition[hidden] {
+  display: none;
+}
+.spider-transition__canvas,
+.spider-transition__freeze {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.spider-transition__canvas {
+  display: block;
+  visibility: hidden;
+}
+/* Keep the body out of the scrolling-container chain: changing its overflow
+   would reposition sticky page sections, including the destination underneath. */
+html.portfolio-transitioning {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+}
+html.portfolio-transitioning [data-transition-page] {
+  pointer-events: none;
+}
+html.portfolio-transitioning [data-transition-page],
+html.portfolio-transitioning [data-transition-page] *,
+html.portfolio-transitioning [data-transition-page] *::before,
+html.portfolio-transitioning [data-transition-page] *::after {
+  animation-play-state: paused !important;
+}
+html[data-spider-transition="capturing"] {
+  cursor: progress;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spider-transition {
+    display: none !important;
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "settings-main",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "title": "Darshan Satbhai — Flutter & React Developer",
+    "description": "Flutter & React developer based in Ahmedabad, Gujarat, India building high-performance mobile, desktop, and web products with modern AI workflows.",
+    "accent": "#e62429",
+    "aboutPopOut": {
+      "centerId": "about-slot-center",
+      "images": [
+        { "id": "about-slot-1", "url": "", "alt": "Photo slot 1 — add your image" },
+        { "id": "about-slot-2", "url": "", "alt": "Photo slot 2 — add your image" },
+        { "id": "about-slot-3", "url": "", "alt": "Photo slot 3 — add your image" },
+        { "id": "about-slot-4", "url": "", "alt": "Photo slot 4 — add your image" },
+        { "id": "about-slot-center", "url": "", "alt": "Darshan Satbhai — center portrait slot" },
+        { "id": "about-slot-5", "url": "", "alt": "Photo slot 5 — add your image" }
+      ]
+    },
+    "aboutMoments": [
+      {
+        "id": "about-story-1",
+        "url": "",
+        "alt": "Image slot — add a workspace or build photo",
+        "title": "Ideas into working code.",
+        "caption": "From an initial sketch to a shipped mobile app, desktop tool, or VS Code extension."
+      },
+      {
+        "id": "about-story-2",
+        "url": "",
+        "alt": "Image slot — add a coding or internship photo",
+        "title": "Hands-on engineering.",
+        "caption": "Summer internships at Praxinfo and daily building sharpened my eye for clean, responsive layouts."
+      },
+      {
+        "id": "about-story-3",
+        "url": "",
+        "alt": "Image slot — add a project screenshot or moment",
+        "title": "AI-augmented momentum.",
+        "caption": "Pairing solid fundamentals with modern LLM workflows lets me prototype, iterate, and ship quickly."
+      }
+    ]
+  }
+]

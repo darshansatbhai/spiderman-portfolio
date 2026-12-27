@@ -1,0 +1,46 @@
+[
+  {
+    "id": "github",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "label": "GitHub",
+    "href": "https://github.com/darshansatbhai",
+    "handle": "darshansatbhai",
+    "icon": "⌘"
+  },
+  {
+    "id": "linkedin",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 1,
+    "isPublished": true,
+    "label": "LinkedIn",
+    "href": "https://www.linkedin.com/in/darshan-satbhai-212600423",
+    "handle": "Darshan Satbhai",
+    "icon": "in"
+  },
+  {
+    "id": "instagram",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 2,
+    "isPublished": true,
+    "label": "Instagram",
+    "href": "https://www.instagram.com/itsokay.darshan/",
+    "handle": "@itsokay.darshan",
+    "icon": "◎"
+  },
+  {
+    "id": "coffee",
+    "createdAt": "2025-01-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 3,
+    "isPublished": true,
+    "label": "Buy Me a Coffee",
+    "href": "https://buymeacoffee.com/darshansatbhai",
+    "handle": "darshansatbhai",
+    "icon": "☕"
+  }
+]

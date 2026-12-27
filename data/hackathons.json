@@ -1,0 +1,58 @@
+[
+  {
+    "id": "milestone-01",
+    "createdAt": "2026-05-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "name": "Praxinfo Flutter Internship",
+    "role": "Organizer",
+    "date": "May 2026",
+    "organizer": "Praxinfo, Ahmedabad",
+    "description": "Completed summer internship training on Mobile Application Development using Flutter, practicing widgets, responsive screen layouts, and structured app design.",
+    "teams": 1,
+    "link": ""
+  },
+  {
+    "id": "milestone-02",
+    "createdAt": "2025-12-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 1,
+    "isPublished": true,
+    "name": "WinDeck Release",
+    "role": "Mentor",
+    "date": "2025",
+    "organizer": "Independent Build",
+    "description": "Engineered and shipped WinDeck — an encrypted wireless PC control suite combining Flutter, Electron.js, Node.js, Socket.IO, PowerShell IPC, and C# Native APIs.",
+    "teams": 1,
+    "link": "https://website-fawn-nine-99.vercel.app/"
+  },
+  {
+    "id": "milestone-03",
+    "createdAt": "2025-08-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 2,
+    "isPublished": true,
+    "name": "VS Code Marketplace Releases",
+    "role": "Mentor",
+    "date": "2025",
+    "organizer": "Visual Studio Marketplace",
+    "description": "Published CodeDoctor (AI error explainer & fixer) and LazyReadme (Gemini-powered README generator) to the VS Code Marketplace.",
+    "teams": 2,
+    "link": "https://marketplace.visualstudio.com/items?itemName=satbhai444.codedoctor"
+  },
+  {
+    "id": "milestone-04",
+    "createdAt": "2025-06-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 3,
+    "isPublished": true,
+    "name": "Praxinfo Web Internship",
+    "role": "Judge",
+    "date": "June 2025",
+    "organizer": "Praxinfo, Ahmedabad",
+    "description": "Completed a 1-month summer training program focused on HTML5, CSS3, structured web pages, and progress reviews.",
+    "teams": 1,
+    "link": ""
+  }
+]

@@ -1,0 +1,1 @@
+Drop your images here and tell me which slot each file belongs to (portrait, WinDeck, Echo Music, SpiddyWeb, CodeDoctor, LazyReadme, My 3D Portfolio, Solar System Explorer, Urban Runner, gallery photos).

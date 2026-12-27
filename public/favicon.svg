@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0d0a0b" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#ef463e" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="30" y="42" text-anchor="middle" font-family="Poppins, Inter, Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="-2" fill="#fffaf7">DS</text>
+  <circle cx="51" cy="40" r="4" fill="#ef463e" />
+</svg>

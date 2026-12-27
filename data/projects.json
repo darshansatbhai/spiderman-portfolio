@@ -1,0 +1,312 @@
+[
+  {
+    "id": "project-01",
+    "createdAt": "2025-12-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 0,
+    "isPublished": true,
+    "title": "WinDeck",
+    "slug": "windeck",
+    "category": "PC Control Suite",
+    "description": "WinDeck turns any Android phone into an ultra-low-latency, AES-256 encrypted touch-screen control deck for Windows PCs over local Wi-Fi. Featuring dynamic context auto-switching, a gyro air mouse (<5ms latency), PowerShell macros, and live system telemetry.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/windeck/1_connect_pc.png",
+      "alt": "WinDeck — Connect PC wirelessly over Wi-Fi",
+      "width": 318,
+      "height": 573
+    },
+    "gallery": [
+      {
+        "url": "/images/projects/windeck/2_launch_apps.png",
+        "alt": "WinDeck — Launch any PC app from your phone",
+        "width": 319,
+        "height": 571
+      },
+      {
+        "url": "/images/projects/windeck/3_system_control.png",
+        "alt": "WinDeck — System controls and media deck",
+        "width": 313,
+        "height": 566
+      },
+      {
+        "url": "/images/projects/windeck/4_website_access.png",
+        "alt": "WinDeck — Instant website access tiles",
+        "width": 306,
+        "height": 564
+      },
+      {
+        "url": "/images/projects/windeck/5_app_specific_controls.png",
+        "alt": "WinDeck — Dynamic app-specific controls",
+        "width": 334,
+        "height": 587
+      }
+    ],
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Provider",
+      "Socket.IO",
+      "Electron.js",
+      "Node.js",
+      "Tailwind CSS",
+      "PowerShell IPC",
+      "C# Native",
+      "AES-256"
+    ],
+    "featured": true,
+    "liveUrl": "https://website-fawn-nine-99.vercel.app/",
+    "githubUrl": "https://github.com/darshansatbhai/WINDECK"
+  },
+  {
+    "id": "project-02",
+    "createdAt": "2025-11-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 1,
+    "isPublished": true,
+    "title": "Lumina Fitness",
+    "slug": "lumina-fitness",
+    "category": "Mobile App",
+    "description": "A cross-platform Flutter fitness companion built to keep workouts simple and consistent. Features guided 30-day challenges, workout discovery filters, quick water and plan actions, and progress history with daily streak tracking.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/lumina-fitness/1.jpeg",
+      "alt": "Lumina Fitness — Home dashboard and workout sessions",
+      "width": 540,
+      "height": 1187
+    },
+    "gallery": [
+      {
+        "url": "/images/projects/lumina-fitness/5.jpeg",
+        "alt": "Lumina Fitness — Discover workouts with category and difficulty filters",
+        "width": 540,
+        "height": 1187
+      },
+      {
+        "url": "/images/projects/lumina-fitness/4.jpeg",
+        "alt": "Lumina Fitness — Progress, streaks, calories, and workout history",
+        "width": 540,
+        "height": 1187
+      },
+      {
+        "url": "/images/projects/lumina-fitness/3.jpeg",
+        "alt": "Lumina Fitness — Brand splash screen",
+        "width": 1080,
+        "height": 2373
+      }
+    ],
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "Firebase",
+      "Mobile App",
+      "UI/UX"
+    ],
+    "featured": true,
+    "liveUrl": "",
+    "githubUrl": ""
+  },
+  {
+    "id": "project-03",
+    "createdAt": "2025-09-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 2,
+    "isPublished": true,
+    "title": "SpiddyWeb",
+    "slug": "spiddyweb",
+    "category": "Secure File Sharing",
+    "description": "Fast, anonymous, and secure temporary file sharing up to 2GB protected by a unique 6-digit PIN — with zero registration, no tracking, and automatic 24-hour self-destruct on Vercel serverless functions.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/spiddyweb/1.png",
+      "alt": "SpiddyWeb — Secure & anonymous file sharing overview",
+      "width": 1024,
+      "height": 639
+    },
+    "gallery": [
+      {
+        "url": "/images/projects/spiddyweb/2.png",
+        "alt": "SpiddyWeb — Retrieve files with a 6-digit PIN",
+        "width": 1024,
+        "height": 639
+      },
+      {
+        "url": "/images/projects/spiddyweb/3.png",
+        "alt": "SpiddyWeb — Upload flow and sharing options",
+        "width": 1024,
+        "height": 641
+      },
+      {
+        "url": "/images/projects/spiddyweb/4.png",
+        "alt": "SpiddyWeb — Security and expiry features",
+        "width": 1024,
+        "height": 639
+      },
+      {
+        "url": "/images/projects/spiddyweb/5.png",
+        "alt": "SpiddyWeb — Clean web sharing interface",
+        "width": 1024,
+        "height": 639
+      }
+    ],
+    "tags": [
+      "Python",
+      "Django",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Vercel Serverless",
+      "Security"
+    ],
+    "featured": true,
+    "liveUrl": "https://spiddy-web.vercel.app",
+    "githubUrl": "https://github.com/darshansatbhai/Spiddy-Web"
+  },
+  {
+    "id": "project-04",
+    "createdAt": "2025-08-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 3,
+    "isPublished": true,
+    "title": "CodeDoctor",
+    "slug": "codedoctor",
+    "category": "VS Code Extension",
+    "description": "An AI-powered error explainer and fixer that lives in your VS Code sidebar, tracks errors in the active file, explains complex issues in plain language, and applies one-click fixes.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/codedoctor/icon.jpg",
+      "alt": "CodeDoctor — VS Code Extension icon",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery": [],
+    "tags": [
+      "TypeScript",
+      "VS Code Extension API",
+      "Node.js",
+      "LLM Integration",
+      "Developer Tools"
+    ],
+    "featured": true,
+    "liveUrl": "https://marketplace.visualstudio.com/items?itemName=satbhai444.codedoctor",
+    "githubUrl": "https://github.com/darshansatbhai/codedoctor"
+  },
+  {
+    "id": "project-05",
+    "createdAt": "2025-07-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 4,
+    "isPublished": true,
+    "title": "LazyReadme",
+    "slug": "lazyreadme",
+    "category": "VS Code Extension",
+    "description": "Uses Google Gemini AI to inspect any project folder directly from the VS Code Explorer context menu and generate a structured, comprehensive README.md in one click.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/lazyreadme/icon.jpg",
+      "alt": "LazyReadme — Gemini AI README Generator icon",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery": [],
+    "tags": [
+      "TypeScript",
+      "VS Code Extension API",
+      "Gemini AI",
+      "@google/genai",
+      "Developer Tools"
+    ],
+    "featured": false,
+    "liveUrl": "https://marketplace.visualstudio.com/items?itemName=satbhai444.lazyreadme",
+    "githubUrl": "https://github.com/darshansatbhai/lazyreadme"
+  },
+  {
+    "id": "project-06",
+    "createdAt": "2025-06-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 5,
+    "isPublished": true,
+    "title": "My 3D Portfolio",
+    "slug": "my-3d-portfolio",
+    "category": "3D Web Experience",
+    "description": "An interactive 3D room portfolio built with React Three Fiber. Visitors can click objects like the laptop, photo frame, and lamp to explore projects, skills, dark mode lighting, and background audio.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/my-3d-portfolio/logo512.png",
+      "alt": "My 3D Portfolio preview mark",
+      "width": 512,
+      "height": 512
+    },
+    "gallery": [],
+    "tags": [
+      "React",
+      "Three.js",
+      "React Three Fiber",
+      "@react-three/drei",
+      "3D Website"
+    ],
+    "featured": false,
+    "liveUrl": "https://my-3d-portfolio-cyan.vercel.app/",
+    "githubUrl": "https://github.com/darshansatbhai/my-3d-portfolio"
+  },
+  {
+    "id": "project-07",
+    "createdAt": "2024-11-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 6,
+    "isPublished": true,
+    "title": "Solar System Explorer",
+    "slug": "solar-system-explorer",
+    "category": "3D Visualization",
+    "description": "An interactive WebGL visualization of the solar system with planets, moons, spacecraft, orbital mechanics, guided tours, orbit-speed controls, and light/dark themes.",
+    "year": "2024",
+    "cover": {
+      "url": "/images/projects/solar-system-explorer/og-image.png",
+      "alt": "Solar System Explorer orbital preview",
+      "width": 1200,
+      "height": 630
+    },
+    "gallery": [],
+    "tags": [
+      "Three.js",
+      "WebGL",
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "featured": false,
+    "liveUrl": "https://solar-system-exploreerr.vercel.app/",
+    "githubUrl": "https://github.com/darshansatbhai/Solar-System-Explorer"
+  },
+  {
+    "id": "project-08",
+    "createdAt": "2025-05-01",
+    "updatedAt": "2026-12-26T00:00:00.000Z",
+    "sortOrder": 7,
+    "isPublished": true,
+    "title": "Urban Runner",
+    "slug": "urban-runner",
+    "category": "3D Browser Game",
+    "description": "A fast-paced 3D endless runner built with Three.js and Rapier Physics (WASM). Dodge trains across 3 lanes, unlock 5 characters and skateboards, and hear procedural Web Audio API sound effects.",
+    "year": "2025",
+    "cover": {
+      "url": "/images/projects/urban-runner/icon.jpg",
+      "alt": "Urban Runner — 3D Endless Runner icon",
+      "width": 1024,
+      "height": 1024
+    },
+    "gallery": [],
+    "tags": [
+      "Three.js",
+      "Rapier Physics",
+      "WASM",
+      "Vite",
+      "Web Audio API",
+      "Vercel"
+    ],
+    "featured": false,
+    "liveUrl": "https://urban-runner-zeta.vercel.app/",
+    "githubUrl": "https://github.com/darshansatbhai/urban-runner"
+  }
+]

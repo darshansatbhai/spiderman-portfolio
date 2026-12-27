@@ -24,13 +24,17 @@ export class JsonFileRepository<T extends { id: string; sortOrder?: number; crea
   private path() { return path.join(/*turbopackIgnore: true*/ dataRoot(), this.file); }
 
   private async read(): Promise<T[]> {
-    await fs.mkdir(dataRoot(), { recursive: true });
     try {
       const parsed: unknown = JSON.parse(await fs.readFile(this.path(), "utf8"));
       return z.array(this.schema).parse(parsed);
     } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-      await this.write(this.seed);
+      const code = (error as NodeJS.ErrnoException).code;
+      if (code !== "ENOENT" && code !== "EROFS" && code !== "EACCES" && code !== "EPERM") throw error;
+      try {
+        await this.write(this.seed);
+      } catch {
+        // Read-only filesystem (serverless hosts): serve the bundled seed content.
+      }
       return this.seed;
     }
   }
